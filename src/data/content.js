@@ -5,7 +5,7 @@ export const EMAIL = 'a.sokolova4work@gmail.com';
 export const STR = {
   en: {
     skip: 'Skip to work', langLabel: 'Language', menu: 'Menu', close: 'Close',
-    nav: ['Work', 'Services & Pricing', 'About', 'Contact'],
+    nav: ['Work', 'About', 'Contact'],
     heroEyebrow: 'AI visual creator & creative director',
     heroTitle1: 'Your product.', heroTitle2: 'A whole new world', heroT2a: 'A whole new ', heroT2b: 'world', workT1: 'Projects', workT2: '', servicesT1: 'Services &', servicesT2: 'pricing', contactT1: 'Start a', contactT2: 'project', aboutCap: 'Detail — Raspberry Jewelry', aboutImgAlt: 'Close-up of a raspberry-inspired beaded necklace on a ceramic plate', openA: 'Open project: ',
     heroSub: 'I create AI product photography, commercial videos and complete visual campaigns for beauty, skincare, jewelry and fashion brands — from the idea and art direction to the final edit.',
@@ -50,7 +50,7 @@ export const STR = {
   },
   ua: {
     skip: 'Перейти до робіт', langLabel: 'Мова', menu: 'Меню', close: 'Закрити',
-    nav: ['Роботи', 'Послуги й ціни', 'Про мене', 'Контакти'],
+    nav: ['Роботи', 'Про мене', 'Контакти'],
     heroEyebrow: 'AI visual creator і креативна директорка',
     heroTitle1: 'Ваш продукт.', heroTitle2: 'Цілий новий світ', heroT2a: 'Цілий новий ', heroT2b: 'світ', workT1: 'Проєкти', workT2: '', servicesT1: 'Послуги й', servicesT2: 'ціни', contactT1: 'Почати', contactT2: 'проєкт', aboutCap: 'Деталь — Малинові прикраси', aboutImgAlt: 'Крупний план намиста з бісеру, натхненного малиною, на керамічній тарілці', openA: 'Відкрити проєкт: ',
     heroSub: 'Я створюю AI-фотографії продуктів, рекламні відео й цілісні візуальні кампанії для брендів краси, догляду, прикрас і моди — від ідеї та арт-дирекшну до фінального монтажу.',
@@ -158,11 +158,6 @@ const ALL_PROJECTS = [
     desc: { en: 'Colourful fringed and furry bags on pedestals, each set against its own bold colour wall.',
       ua: 'Яскраві сумки з бахромою та хутром на подіумах — кожна на тлі власної насиченої кольорової стіни.' },
     deliv: DV.film('0:10'), videos: [vid('bags', 'bags', '0:10')], photos: [] },
-  { id: 'silver', unofficial: true, kind: 'video', tags: ['video'], title: { en: 'Silver forms', ua: 'Срібні форми' },
-    type: { en: 'Jewelry film', ua: 'Відео для прикрас' }, cover: 'poster-jwlr', pos: '50% 60%',
-    desc: { en: 'A sculptural silver jewelry film — liquid metal lines flowing across dark, textured stone.',
-      ua: 'Відео про скульптурні срібні прикраси — лінії рідкого металу на темному фактурному камені.' },
-    deliv: DV.film('0:14'), videos: [vid('silver', 'jwlr', '0:14')], photos: [] },
   { id: 'scene', unofficial: true, kind: 'video', tags: ['video'], title: { en: 'Evening scene', ua: 'Вечірня сцена' },
     type: { en: 'Character-led fashion film', ua: 'Fashion-відео з персонажами' }, cover: 'poster-mc', pos: '50% 40%',
     desc: { en: 'A character-led fashion and jewelry scene: two figures, an old-world interior and a statement necklace.',
@@ -176,21 +171,64 @@ const ALL_PROJECTS = [
       ua: 'Готельний номер, якого не мало б існувати, і гість, який не пам’ятає, як заселився. Наративна історія про пам’ять, сумнів і двері, до яких постійно повертаєшся.' },
     deliv: { en: ['Horizontal film · 0:50 · 16:9', 'Written, directed & edited'], ua: ['Горизонтальне відео · 0:50 · 16:9', 'Сценарій, режисура й монтаж'] },
     videos: [vid('room505', 'room505', '0:50', '16/9')], photos: [] },
-  { id: 'cupcake', kind: 'video', tags: ['video'], title: { en: 'Cupcake', ua: 'Cupcake' },
-    type: { en: 'Animated short', ua: 'Анімаційна історія' }, cover: 'poster-cupcake', pos: '50% 45%',
-    desc: { en: 'A small, sweet and slightly absurd story with characters who feel like they’ve always existed — a puppy’s story told with warmth and an emotional payoff.',
-      ua: 'Маленька, солодка й трохи абсурдна історія з персонажами, які ніби існували завжди, — історія цуценяти, розказана тепло й зворушливо.' },
-    deliv: DV.film('0:45'), videos: [vid('cupcake', 'cupcake', '0:45')], photos: [] },
   { id: 'ugc', unofficial: true, kind: 'video', tags: ['video', 'ugc'], title: { en: 'AI UGC — Skincare', ua: 'AI UGC — догляд за шкірою' },
     type: { en: 'AI UGC · Beauty content', ua: 'AI UGC · Б’юті-контент' }, cover: 'poster-ugc', pos: '50% 30%',
     desc: { en: 'A realistic skincare demonstration with virtual talent — natural product interactions and the easy, lived-in feel of lifestyle advertising.',
       ua: 'Реалістична демонстрація догляду за шкірою з віртуальною моделлю — природна взаємодія з продуктом і невимушена атмосфера лайфстайл-реклами.' },
-    deliv: DV.film('0:26'), videos: [vid('ugc', 'ugc', '0:26')], photos: [] }
+    deliv: DV.film('0:26'), videos: [vid('ugc', 'ugc', '0:26')], photos: [] },
+
+  // ---- Added 2026-12-11 ----
+  { id: 'loccitane', unofficial: true, kind: 'video', tags: ['video'], title: { en: 'L’Occitane', ua: 'L’Occitane' },
+    type: { en: 'Skincare film', ua: 'Відео для догляду за шкірою' }, cover: 'poster-loccitane', pos: '50% 40%',
+    desc: { en: 'A fairytale forest of giant white blossoms: a woman in a sculptural ivory gown, and the golden immortelle oils resting on moss.',
+      ua: 'Казковий ліс велетенських білих квітів: жінка в скульптурній сукні кольору слонової кістки й золотаві олії з безсмертником на моху.' },
+    deliv: DV.film('0:22'), videos: [vid('loccitane', 'loccitane', '0:22')], photos: [] },
+  { id: 'gepur', unofficial: true, kind: 'video', tags: ['video'], title: { en: 'Gepur', ua: 'Gepur' },
+    type: { en: 'Fashion film', ua: 'Fashion-відео' }, cover: 'poster-gepur', pos: '50% 40%',
+    desc: { en: 'A fashion film for evening dresses: a model moves between snakeskin green and tiger-print sets, from a black draped dress to a red one.',
+      ua: 'Fashion-відео для вечірніх суконь: модель переходить між зеленою зміїною й тигровою локаціями — від чорної драпірованої сукні до червоної.' },
+    deliv: DV.film('0:17'), videos: [vid('gepur', 'gepur', '0:17')], photos: [] },
+  { id: 'lamel', unofficial: true, kind: 'video', tags: ['video'], title: { en: 'Lamel · Lip Duty', ua: 'Lamel · Lip Duty' },
+    type: { en: 'Beauty product film', ua: 'Б’юті-відео продукту' }, cover: 'poster-lamel', pos: '50% 40%',
+    desc: { en: 'A festive “time to shine” film for a lip product: a glitter clock face, pink tinsel and a shower of tubes.',
+      ua: 'Святкове відео «time to shine» для засобу для губ: годинник із блискіток, рожева мішура й злива туб.' },
+    deliv: DV.film('0:08'), videos: [vid('lamel', 'lamel', '0:08')], photos: [] },
+  { id: 'roshen', unofficial: true, kind: 'video', tags: ['video'], title: { en: 'Roshen', ua: 'Roshen' },
+    type: { en: 'Holiday film', ua: 'Святкове відео' }, cover: 'poster-roshen', pos: '50% 50%',
+    desc: { en: 'A snowy winter-forest holiday film: a sled, red gift bags, pine cones and squirrels among the lights.',
+      ua: 'Святкове відео в засніженому зимовому лісі: санчата, червоні подарункові мішечки, шишки й білки серед вогників.' },
+    deliv: DV.film('0:28'), videos: [vid('roshen', 'roshen', '0:28')], photos: [] },
+  { id: 'onebyone', unofficial: true, kind: 'video', tags: ['video'], title: { en: 'One by One', ua: 'One by One' },
+    type: { en: 'Fashion film', ua: 'Fashion-відео' }, cover: 'poster-one-by-one', pos: '50% 40%',
+    desc: { en: 'A holiday fashion film built on tarot cards: “Which card is yours?” — each card reveals a look, from The Moon to The Empress.',
+      ua: 'Святкове fashion-відео на основі карт таро: «Яка карта твоя?» — кожна карта відкриває образ, від Місяця до Імператриці.' },
+    deliv: DV.film('0:15'), videos: [vid('one-by-one', 'one-by-one', '0:15')], photos: [] },
+  { id: 'christmaswish', kind: 'video', tags: ['video'], title: { en: 'Christmas Wish', ua: 'Різдвяне бажання' },
+    type: { en: 'Holiday story film', ua: 'Святкова історія' }, cover: 'poster-christmas-wish', pos: '50% 40%',
+    desc: { en: 'A warm Christmas story around a burgundy handbag: city streets, a café, a fireside evening and the gift that ties it together.',
+      ua: 'Тепла різдвяна історія навколо бордової сумки: міські вулиці, кав’ярня, вечір біля каміна й подарунок, що все поєднує.' },
+    deliv: DV.film('0:30'), videos: [vid('christmas-wish', 'christmas-wish', '0:30')], photos: [] },
+  { id: 'dogshelter', kind: 'video', tags: ['video'], title: { en: 'Dog Shelter', ua: 'Притулок для собак' },
+    type: { en: 'Animated short', ua: 'Анімаційна історія' }, cover: 'poster-dog-shelter', pos: '50% 50%',
+    desc: { en: 'An animated story about a shelter puppy waiting in its kennel — until someone comes to take it home.',
+      ua: 'Анімаційна історія про цуценя з притулку, яке чекає у вольєрі, — доки хтось не прийде забрати його додому.' },
+    deliv: DV.film('0:25'), videos: [vid('dog-shelter', 'dog-shelter', '0:25')], photos: [] },
+  { id: 'msrightswipe', kind: 'video', tags: ['video'], title: { en: 'Ms. Right Swipe', ua: 'Ms. Right Swipe' },
+    type: { en: 'Short story film', ua: 'Коротка історія' }, cover: 'poster-ms-right-swipe', pos: '50% 40%',
+    desc: { en: 'A talking-to-camera dating story told in quick scenes — dinners, bars and city streets.',
+      ua: 'Історія про побачення, розказана просто в камеру, у швидких сценах — вечері, бари й міські вулиці.' },
+    deliv: DV.film('0:33'), videos: [vid('ms-right-swipe', 'ms-right-swipe', '0:33')], photos: [] },
+  { id: 'stickfilm', kind: 'video', tags: ['video'], title: { en: 'Arthur Collects Sticks', ua: 'Артур збирає палички' },
+    type: { en: 'Short story film', ua: 'Коротка історія' }, cover: 'poster-stick-film', pos: '50% 40%',
+    desc: { en: 'A quiet, Wes Anderson–style story about a boy named Arthur and his collection of sticks — from the small ones to his favourite.',
+      ua: 'Тиха історія в стилі Веса Андерсона про хлопчика Артура та його колекцію паличок — від найменших до улюбленої.' },
+    deliv: DV.film('0:33'), videos: [vid('stick-film', 'stick-film', '0:33')], photos: [] }
 ];
 
 // Shown first in "Projects", in this order, then everything else. The filters and the
 // popup's previous/next use the same order.
-export const FEATURED = ['ngd', 'centella', 'laneige', 'sunscreen', 'bags', 'ugc'];
+// The films added 2026-12-11 come first, then the earlier picks
+export const FEATURED = ['loccitane', 'christmaswish', 'onebyone', 'gepur', 'lamel', 'roshen', 'dogshelter', 'msrightswipe', 'stickfilm', 'ngd', 'centella', 'laneige', 'sunscreen', 'bags', 'ugc'];
 export const PROJECTS = [
   ...FEATURED.map((id) => ALL_PROJECTS.find((p) => p.id === id)),
   ...ALL_PROJECTS.filter((p) => !FEATURED.includes(p.id))

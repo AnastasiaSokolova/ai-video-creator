@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { EMAIL } from '../data/content.js';
 
-const NAV = ['#work', '#services', '#about', '#contact'];
+const NAV = ['#work', '#about', '#contact'];
 
 export default function Header({ t, lang, setLang, wide, menu, setMenu }) {
   // Escape closes the phone menu; it also closes when the window grows to desktop width

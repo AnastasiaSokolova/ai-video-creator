@@ -31,7 +31,7 @@ export default function ProjectModal({ t, lang, openId, setOpenId, onSimilar }) 
             <div className="m-body">
               <div className="m-info">
                 <p className="mono muted m-type">{p.type[lang]}</p>
-                <h2 id="m-title" className="serif">{p.title[lang]}</h2>
+                <h2 id="m-title" className="grotesk">{p.title[lang]}</h2>
                 {p.note && <span className="m-note">{p.note[lang]}</span>}
                 <p className="m-desc">{p.desc[lang]}</p>
                 {p.unofficial && <p className="m-disclaimer">{t.unofficial}</p>}

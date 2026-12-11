@@ -3,8 +3,8 @@ import { EMAIL, FORM_ENDPOINT, PKG } from '../data/content.js';
 
 export function serviceText(id, t, lang) {
   const ua = lang === 'ua';
-  for (const g of PKG) for (const [pid, price, en, uk] of g.items) {
-    if (pid === id) return (ua ? uk : en) + ' — ' + t.from + ' ' + price;
+  for (const g of PKG) for (const [pid, , en, uk] of g.items) {
+    if (pid === id) return ua ? uk : en;
   }
   return id === 'other' ? t.other : '';
 }
@@ -113,17 +113,15 @@ export default function Contact({ t, lang, form, setForm, focusKey }) {
     <section id="contact" className="contact" aria-labelledby="contact-title">
       <div className="wrap contact-grid">
         <div className="contact-intro">
-          <h2 id="contact-title" className="serif">{t.contactT1}<br /><em>{t.contactT2}</em></h2>
+          <h2 id="contact-title" className="grotesk">{t.contactT1}<br /><em>{t.contactT2}</em></h2>
           <p>{t.contactIntro}</p>
-          <p className="contact-alt">{t.emailAlt}</p>
-          <a href={`mailto:${EMAIL}`} className="contact-email">{EMAIL}</a>
         </div>
 
         <div className="contact-form-col">
           {status === 'success' ? (
             <div role="status" tabIndex={-1} ref={successRef} className="form-success">
               <span aria-hidden="true" className="success-check">✓</span>
-              <h3>{t.successTitle}</h3>
+              <h3 className="grotesk">{t.successTitle}</h3>
               <p>{t.successBody(sentTo)}</p>
               <button type="button" className="btn btn-ghost" onClick={reset}>{t.sendAnother}</button>
             </div>

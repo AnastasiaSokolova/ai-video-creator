@@ -4,7 +4,6 @@ import { prefersReducedMotion, useWide } from './hooks/media.js';
 import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
 import Work from './components/Work.jsx';
-import Services from './components/Services.jsx';
 import About, { Process } from './components/About.jsx';
 import Contact from './components/Contact.jsx';
 import ProjectModal from './components/ProjectModal.jsx';
@@ -63,9 +62,8 @@ export default function App() {
     <>
       <Header t={t} lang={lang} setLang={setLang} wide={wide} menu={menu} setMenu={setMenu} />
       <main id="top">
-        <Hero t={t} modalOpen={!!openId} />
+        <Hero t={t} />
         <Work t={t} lang={lang} onOpen={openProject} />
-        <Services t={t} lang={lang} onPick={(id) => goContact(id)} />
         <Process t={t} />
         <About t={t} />
         <Contact t={t} lang={lang} form={form} setForm={setForm} focusKey={focusKey} />

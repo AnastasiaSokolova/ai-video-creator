@@ -2,11 +2,11 @@
 export function Process({ t }) {
   return (
     <section className="process wrap" aria-labelledby="process-title">
-      <h2 id="process-title" className="serif">{t.processTitle}</h2>
+      <h2 id="process-title" className="grotesk">{t.processTitle}</h2>
       <ol className="steps">
         {t.steps.map((text, i) => (
           <li key={text}>
-            <span aria-hidden="true" className="step-num serif">{String(i + 1).padStart(2, '0')}</span>
+            <span aria-hidden="true" className="step-num grotesk">{i + 1}.</span>
             <span className="step-text">{text}</span>
           </li>
         ))}
